@@ -39,7 +39,6 @@ CURE models cross-modal alignment uncertainty with evidential learning. It filte
 | Project | Description | Focus |
 | :-- | :-- | :-- |
 | [FastOpd](https://github.com/zbzzbzzbz/FastOpd) | Online preference distillation from a Qwen3-VL teacher into a BLIP-2 student. The student and teacher share one GPU through vLLM sleep/wake and optimizer offloading, and teacher ranking is accelerated with speculative decoding. | Post-training · Infra |
-| [MultiAgentPoker](https://github.com/zbzzbzzbz/MultiAgentPoker) | A multi-agent Texas Hold'em environment powered by LLMs, where humans play against AI players in real time. | Agent |
 
 ### 🧰 Toolbox
 
